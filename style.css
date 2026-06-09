@@ -147,7 +147,7 @@ a { color: inherit; text-decoration: none; }
 .hero {
   position: relative; overflow: hidden; min-height: 92vh; display: flex; align-items: flex-end;
   padding: calc(var(--nav-h) + 40px) 0 64px;
-  background: #cfe2ec url("img/pilar-banner.png") no-repeat center top;
+  background: #0f2e42 url("img/hero-banner.jpg") no-repeat center center;
   background-size: cover;
 }
 .hero-overlay {
@@ -406,7 +406,7 @@ a { color: inherit; text-decoration: none; }
   .nav-cta { margin-top: 14px; width: 100%; }
   .hamburger { display: flex; }
 
-  .hero { min-height: 88vh; background-position: center top; }
+  .hero { min-height: 88vh; background-position: center center; }
   .badge { margin-left: 0; }
   .hero h1.display { font-size: clamp(2.2rem, 9vw, 3.2rem); }
 
